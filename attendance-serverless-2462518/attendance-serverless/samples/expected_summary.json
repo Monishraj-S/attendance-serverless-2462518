@@ -1,0 +1,16 @@
+{
+  "number_of_students": 5,
+  "average_attendance_percentage": 79.0,
+  "students_below_75": [
+    {
+      "student_id": "S002",
+      "name": "Diya",
+      "attendance_percentage": 70.0
+    },
+    {
+      "student_id": "S004",
+      "name": "Meera",
+      "attendance_percentage": 60.0
+    }
+  ]
+}

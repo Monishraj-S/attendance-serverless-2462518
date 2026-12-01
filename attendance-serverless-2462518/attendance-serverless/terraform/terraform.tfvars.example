@@ -1,0 +1,4 @@
+gcp_project = "REPLACE_WITH_YOUR_PROJECT_ID"
+register_number = "2462518"
+# If a bucket already exists in another account, choose a short suffix, e.g. "-m01".
+suffix = ""

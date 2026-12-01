@@ -1,0 +1,10 @@
+test_boundary_and_names (test_attendance.AttendanceTests.test_boundary_and_names) ... ok
+test_invalid_rows (test_attendance.AttendanceTests.test_invalid_rows) ... ok
+test_missing_column (test_attendance.AttendanceTests.test_missing_column) ... ok
+test_non_csv (test_attendance.AttendanceTests.test_non_csv) ... ok
+test_valid (test_attendance.AttendanceTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
